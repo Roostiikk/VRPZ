@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scipy
+sqlalchemy
+psycopg2-binary
+pyedflib
+wfdb
+jupyter
+ipykernel
+nbconvert
+flake8
