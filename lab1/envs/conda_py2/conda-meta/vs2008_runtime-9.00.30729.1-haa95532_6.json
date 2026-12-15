@@ -1,0 +1,95 @@
+{
+  "name": "vs2008_runtime",
+  "version": "9.00.30729.1",
+  "build": "haa95532_6",
+  "build_number": 6,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "vs2008_runtime-9.00.30729.1-haa95532_6.conda",
+  "md5": "57c6ba2eb9e9eeceebcc412c9d95ba46",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/vs2008_runtime-9.00.30729.1-haa95532_6.conda",
+  "sha256": "f6d879d880c3ae45dcb6e23c77db8e2ca1a947247664e46e26a7489a4a19452d",
+  "depends": [],
+  "constrains": [],
+  "license": "",
+  "timestamp": 1642409026000,
+  "size": 512860,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\Illya\\miniconda3\\pkgs\\vs2008_runtime-9.00.30729.1-haa95532_6.conda",
+  "extracted_package_dir": "C:\\Users\\Illya\\miniconda3\\pkgs\\vs2008_runtime-9.00.30729.1-haa95532_6",
+  "files": [
+    "Library/bin/msvcm90.dll",
+    "Library/bin/msvcp90.dll",
+    "Library/bin/msvcr90.dll",
+    "Library/bin/vcomp90.dll",
+    "msvcm90.dll",
+    "msvcp90.dll",
+    "msvcr90.dll",
+    "vcomp90.dll"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Library/bin/msvcm90.dll",
+        "path_type": "hardlink",
+        "sha256": "61a8940b5203d3e8daf5aa67fd1ffb323b0c7b4e375d766eeebdcab4b015d4be",
+        "size_in_bytes": 245760,
+        "sha256_in_prefix": "61a8940b5203d3e8daf5aa67fd1ffb323b0c7b4e375d766eeebdcab4b015d4be"
+      },
+      {
+        "_path": "Library/bin/msvcp90.dll",
+        "path_type": "hardlink",
+        "sha256": "a70f522b931c88bbcbfafbf2fb93a66d4ca006806fde9913aedbd415eaa050c5",
+        "size_in_bytes": 853328,
+        "sha256_in_prefix": "a70f522b931c88bbcbfafbf2fb93a66d4ca006806fde9913aedbd415eaa050c5"
+      },
+      {
+        "_path": "Library/bin/msvcr90.dll",
+        "path_type": "hardlink",
+        "sha256": "3835b0c0482f635f614809f376398b1fef12993e414997ae3b8c3b2d54cc105e",
+        "size_in_bytes": 624464,
+        "sha256_in_prefix": "3835b0c0482f635f614809f376398b1fef12993e414997ae3b8c3b2d54cc105e"
+      },
+      {
+        "_path": "Library/bin/vcomp90.dll",
+        "path_type": "hardlink",
+        "sha256": "5fa03210bae43c4865f1d9a057cfddf607e0ae8a8d975c92ad66b556486259d5",
+        "size_in_bytes": 56656,
+        "sha256_in_prefix": "5fa03210bae43c4865f1d9a057cfddf607e0ae8a8d975c92ad66b556486259d5"
+      },
+      {
+        "_path": "msvcm90.dll",
+        "path_type": "hardlink",
+        "sha256": "61a8940b5203d3e8daf5aa67fd1ffb323b0c7b4e375d766eeebdcab4b015d4be",
+        "size_in_bytes": 245760,
+        "sha256_in_prefix": "61a8940b5203d3e8daf5aa67fd1ffb323b0c7b4e375d766eeebdcab4b015d4be"
+      },
+      {
+        "_path": "msvcp90.dll",
+        "path_type": "hardlink",
+        "sha256": "a70f522b931c88bbcbfafbf2fb93a66d4ca006806fde9913aedbd415eaa050c5",
+        "size_in_bytes": 853328,
+        "sha256_in_prefix": "a70f522b931c88bbcbfafbf2fb93a66d4ca006806fde9913aedbd415eaa050c5"
+      },
+      {
+        "_path": "msvcr90.dll",
+        "path_type": "hardlink",
+        "sha256": "3835b0c0482f635f614809f376398b1fef12993e414997ae3b8c3b2d54cc105e",
+        "size_in_bytes": 624464,
+        "sha256_in_prefix": "3835b0c0482f635f614809f376398b1fef12993e414997ae3b8c3b2d54cc105e"
+      },
+      {
+        "_path": "vcomp90.dll",
+        "path_type": "hardlink",
+        "sha256": "5fa03210bae43c4865f1d9a057cfddf607e0ae8a8d975c92ad66b556486259d5",
+        "size_in_bytes": 56656,
+        "sha256_in_prefix": "5fa03210bae43c4865f1d9a057cfddf607e0ae8a8d975c92ad66b556486259d5"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\Illya\\miniconda3\\pkgs\\vs2008_runtime-9.00.30729.1-haa95532_6",
+    "type": 1
+  }
+}

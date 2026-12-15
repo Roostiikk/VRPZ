@@ -1,0 +1,31 @@
+{
+  "name": "vc",
+  "version": "9",
+  "build": "h2eaa2aa_6",
+  "build_number": 6,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "vc-9-h2eaa2aa_6.conda",
+  "md5": "9facb65cb12facfde4677b7bbccb2f71",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/vc-9-h2eaa2aa_6.conda",
+  "sha256": "5ccb132ba27904b9348dcb81d2fe0d699f5f08e1cdcafbf5b4261e2cc12626f6",
+  "depends": [
+    "vs2008_runtime >=9.0.30729.1,<10.0a0"
+  ],
+  "constrains": [],
+  "license": "Modified BSD License (3-clause)",
+  "timestamp": 1642409032000,
+  "size": 4874,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\Illya\\miniconda3\\pkgs\\vc-9-h2eaa2aa_6.conda",
+  "extracted_package_dir": "C:\\Users\\Illya\\miniconda3\\pkgs\\vc-9-h2eaa2aa_6",
+  "files": [],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": []
+  },
+  "link": {
+    "source": "C:\\Users\\Illya\\miniconda3\\pkgs\\vc-9-h2eaa2aa_6",
+    "type": 1
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "wincertstore",
+  "version": "0.2",
+  "build": "py27hf04cefb_0",
+  "build_number": 0,
+  "channel": "https://repo.anaconda.com/pkgs/main/win-64",
+  "subdir": "win-64",
+  "fn": "wincertstore-0.2-py27hf04cefb_0.conda",
+  "md5": "e52a538ac3e6e6e16cafe6320b548cf3",
+  "url": "https://repo.anaconda.com/pkgs/main/win-64/wincertstore-0.2-py27hf04cefb_0.conda",
+  "sha256": "0f3720b0edfca1d6b3aad6fef62a0d2c67250c455d4f5c864692500683544bd0",
+  "depends": [
+    "python >=2.7,<2.8.0a0"
+  ],
+  "constrains": [],
+  "license": "PSF 2",
+  "timestamp": 1505849035000,
+  "size": 13985,
+  "_requested_specs": [],
+  "package_tarball_full_path": "C:\\Users\\Illya\\miniconda3\\pkgs\\wincertstore-0.2-py27hf04cefb_0.conda",
+  "extracted_package_dir": "C:\\Users\\Illya\\miniconda3\\pkgs\\wincertstore-0.2-py27hf04cefb_0",
+  "files": [
+    "Lib/site-packages/wincertstore-0.2-py2.7.egg-info",
+    "Lib/site-packages/wincertstore.py",
+    "Lib/site-packages/wincertstore.pyc"
+  ],
+  "paths_data": {
+    "paths_version": 1,
+    "paths": [
+      {
+        "_path": "Lib/site-packages/wincertstore-0.2-py2.7.egg-info",
+        "path_type": "hardlink",
+        "sha256": "93144d788fa39ec56670ebda46565e24e2ee60e213d4c68b0d81af3877772545",
+        "size_in_bytes": 5785,
+        "sha256_in_prefix": "93144d788fa39ec56670ebda46565e24e2ee60e213d4c68b0d81af3877772545"
+      },
+      {
+        "_path": "Lib/site-packages/wincertstore.py",
+        "path_type": "hardlink",
+        "sha256": "9eb1879f68dcdd125eb0ed737ed331f16e335a6a5208ec9f26fd3dd6220cfd08",
+        "size_in_bytes": 11873,
+        "sha256_in_prefix": "9eb1879f68dcdd125eb0ed737ed331f16e335a6a5208ec9f26fd3dd6220cfd08"
+      },
+      {
+        "_path": "Lib/site-packages/wincertstore.pyc",
+        "path_type": "hardlink",
+        "sha256": "b47df33ac2d36ca11a9be3f895224f60dbfe0b60289d8f4d963f0edb1bfd4faf",
+        "size_in_bytes": 13141,
+        "sha256_in_prefix": "b47df33ac2d36ca11a9be3f895224f60dbfe0b60289d8f4d963f0edb1bfd4faf"
+      }
+    ]
+  },
+  "link": {
+    "source": "C:\\Users\\Illya\\miniconda3\\pkgs\\wincertstore-0.2-py27hf04cefb_0",
+    "type": 1
+  }
+}
